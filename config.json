@@ -17,14 +17,20 @@
     {
       "type": "phone",
       "label": "TELEFON RAQAMI",
-      "value": "+998 97 457 07 71",
-      "url": "tel:+998974570771"
+      "value": "+998 91 100 32 05",
+      "url": "tel:+998911003205"
     },
     {
       "type": "instagram",
       "label": "INSTAGRAM",
-      "value": "@renzooo_76",
-      "url": "https://instagram.com/renzooo_76"
+      "value": "@qodirovv.murod",
+      "url": "https://instagram.com/qodirovv.murod"
+    },
+    {
+      "type": "telegram",
+      "label": "Telegram",
+      "value": "@murodqodirovv",
+      "url": "https://t.me/murodqodirovv"
     }
   ]
 }
